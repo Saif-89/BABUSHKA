@@ -1,0 +1,84 @@
+{
+  "all_fields": {
+    "agent": {
+      "id": "002",
+      "ip": "172.30.46.10",
+      "name": "srv-db01"
+    },
+    "data": {
+      "dstuser": "dbadmin",
+      "srcip": "172.30.46.42",
+      "srcport": "58982"
+    },
+    "decoder": {
+      "name": "sshd",
+      "parent": "sshd"
+    },
+    "full_log": "2026-11-30T07:54:04.018982+00:00 srv-db01 sshd[1917]: Failed password for dbadmin from 172.30.46.42 port 58982 ssh2",
+    "id": "1796025244.3075311",
+    "location": "/var/log/auth.log",
+    "manager": {
+      "name": "wazuh.manager"
+    },
+    "predecoder": {
+      "program_name": "sshd",
+      "timestamp": "2026-11-30T07:54:04.018982+00:00"
+    },
+    "previous_output": "2026-11-30T07:54:02.168906+00:00 srv-db01 sshd[1915]: Failed password for dbadmin from 172.30.46.42 port 58968 ssh2\n2026-11-30T07:53:59.250285+00:00 srv-db01 sshd[1913]: Failed password for dbadmin from 172.30.46.42 port 41390 ssh2\n2026-11-30T07:53:55.809231+00:00 srv-db01 sshd[1911]: Failed password for dbadmin from 172.30.46.42 port 41388 ssh2\n2026-11-30T07:53:51.546509+00:00 srv-db01 sshd[1909]: Failed password for dbadmin from 172.30.46.42 port 41372 ssh2\n2026-11-30T07:53:47.626955+00:00 srv-db01 sshd[1907]: Failed password for dbadmin from 172.30.46.42 port 38262 ssh2\n2026-11-30T07:53:44.378247+00:00 srv-db01 sshd[1905]: Failed password for dbadmin from 172.30.46.42 port 38258 ssh2\n2026-11-30T07:53:41.675540+00:00 srv-db01 sshd[1903]: Failed password for dbadmin from 172.30.46.42 port 38246 ssh2",
+    "rule": {
+      "description": "sshd: brute force trying to get access to the system. Authentication failed.",
+      "firedtimes": 1,
+      "frequency": 8,
+      "gdpr": [
+        "IV_35.7.d",
+        "IV_32.2"
+      ],
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "hipaa": [
+        "164.312.b"
+      ],
+      "id": "5763",
+      "level": 10,
+      "mail": false,
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      },
+      "nist_800_53": [
+        "SI.4",
+        "AU.14",
+        "AC.7"
+      ],
+      "pci_dss": [
+        "11.4",
+        "10.2.4",
+        "10.2.5"
+      ],
+      "tsc": [
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ]
+    },
+    "timestamp": "2026-11-30T07:54:04.151+0000"
+  },
+  "id": "1796025244.3075311",
+  "pretext": "WAZUH Alert",
+  "rule_id": "5763",
+  "severity": 3,
+  "text": "2026-11-30T07:54:04.018982+00:00 srv-db01 sshd[1917]: Failed password for dbadmin from 172.30.46.42 port 58982 ssh2",
+  "timestamp": "2026-11-30T07:54:04.151+0000",
+  "title": "sshd: brute force trying to get access to the system. Authentication failed."
+}

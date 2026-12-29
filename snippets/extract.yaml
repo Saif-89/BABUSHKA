@@ -1,0 +1,9 @@
+value:
+  rule_id: ${{ TRIGGER.all_fields.rule.id }}
+  level: ${{ TRIGGER.all_fields.rule.level }}
+  description: ${{ TRIGGER.all_fields.rule.description }}
+  agent_id: ${{ TRIGGER.all_fields.agent.id }}
+  agent_name: ${{ TRIGGER.all_fields.agent.name }}
+  srcip: ${{ TRIGGER.all_fields.data.srcip }}
+  dstuser: ${{ TRIGGER.all_fields.data.dstuser }}
+  log: ${{ TRIGGER.all_fields.full_log }}

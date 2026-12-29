@@ -1,0 +1,7 @@
+summary: ${{ "[W2] " + ACTIONS.extract.result.description }}
+description: ${{ ACTIONS.parse.result.summary }}
+severity: high
+priority: medium
+payload:
+  alert: ${{ ACTIONS.extract.result }}
+  ai: ${{ ACTIONS.parse.result }}

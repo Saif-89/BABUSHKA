@@ -1,0 +1,9 @@
+#!/usr/bin/with-contenv sh
+# Velociraptor endpoint agent for the Wazuh manager container. The config and
+# writeback file live on the wazuh-manager-velox volume so the client keeps its
+# identity across container recreation.
+mkdir -p /etc/velociraptor
+if [ ! -f /etc/velociraptor/client.config.yaml ]; then
+  install -m 600 /usr/local/share/velociraptor/client.config.yaml /etc/velociraptor/client.config.yaml
+fi
+exec /usr/local/bin/velociraptor --config /etc/velociraptor/client.config.yaml client

@@ -1,0 +1,40 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.envrc
+
+# Dependencies and generated output
+**/node_modules/
+**/dist/
+**/coverage/
+*.log
+
+# Local data, databases, and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+
+# Private keys and certificates (generated PKI runtime state)
+*.pem
+*.crt
+*.key
+*.p12
+*.pfx
+*.ppk
+id_rsa*
+gateway/certs/
+
+# Captured lab evidence may contain live identifiers and event data
+docs/screenshots/
+docs/reports/
+docs/COMPTE_RENDU.md
+docs/PRESENTATION_REPORT.md
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

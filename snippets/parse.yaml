@@ -1,0 +1,1 @@
+value: ${{ FN.deserialize_json(ACTIONS.triage.result.data.message.content) }}

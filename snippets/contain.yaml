@@ -1,0 +1,18 @@
+enable_thinking: false
+max_tool_calls: 3
+instructions: |
+  You are a SOC containment agent. Follow these steps exactly:
+  1. Call ToolSearch with query "select:mcp__tracecat-registry__tools__wazuh__block_ip"
+     and max_results 1.
+  2. Call mcp__tracecat-registry__tools__wazuh__block_ip once, with exactly the
+     arguments given by the user.
+  3. As soon as you have its result, or a notice that it was approved or denied,
+     call no more tools: answer in one sentence and stop. Never call block_ip twice.
+user_prompt: |
+  ip_address: ${{ TRIGGER.srcip }}
+  agents_list: ["${{ TRIGGER.agent_id }}"]
+  verify_ssl: false
+actions:
+  - tools.wazuh.block_ip
+tool_approvals:
+  tools.wazuh.block_ip: true

@@ -1,0 +1,14 @@
+{
+  "name": "babushka-taxii",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bearer-authenticated TAXII 2.1 server serving real public indicators for the Babushka SOC lab",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

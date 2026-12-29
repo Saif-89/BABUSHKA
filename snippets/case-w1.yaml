@@ -1,0 +1,5 @@
+summary: ${{ "[W1] " + ACTIONS.extract.result.description }}
+description: ${{ "Source " + ACTIONS.extract.result.srcip + " account " + ACTIONS.extract.result.dstuser + " agent " + ACTIONS.extract.result.agent_name }}
+severity: high
+priority: medium
+payload: ${{ ACTIONS.extract.result }}

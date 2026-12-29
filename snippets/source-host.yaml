@@ -1,0 +1,3 @@
+base_url: https://wazuh.manager:55000
+verify_ssl: false
+ip: ${{ ACTIONS.extract.result.srcip }}
