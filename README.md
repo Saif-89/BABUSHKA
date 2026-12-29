@@ -2,9 +2,6 @@
 
 **An AI-augmented Security Operations Center in one self-hosted workspace.**  
 Detect, triage, investigate, hunt, contain and document — with a model-agnostic AI analyst that stays inside a strict, sandboxed trust boundary.
-
-> **Personal project** — designed, built and maintained by **Saifallah Braham** ([@Saif-89](https://github.com/Saif-89)). Full architecture, backend, frontend, integrations, detection and automation workflows, security engineering, private PKI/TLS and documentation are my own work, built on top of the open-source security tools acknowledged below.
-
 ---
 
 ## Why Babushka
